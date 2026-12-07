@@ -1,0 +1,2938 @@
+[
+ {
+  "id": "R7100",
+  "filename": "riverside_signal_s01e01_master_1080p_en-us.mov",
+  "episodeCode": "RIVS01001",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7101",
+  "filename": "riverside_signal_s01e01_caption_en-us.dfxp",
+  "episodeCode": "RIVS01001",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7102",
+  "filename": "riverside_signal_s01e01_caption_es-la.dfxp",
+  "episodeCode": "RIVS01001",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7103",
+  "filename": "riverside_signal_s01e01_caption_es-la.scc",
+  "episodeCode": "RIVS01001",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7104",
+  "filename": "riverside_signal_s01e02_master_1080p_en-us.mov",
+  "episodeCode": "RIVS01002",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7105",
+  "filename": "riverside_signal_s01e02_caption_en-us.dfxp",
+  "episodeCode": "RIVS01002",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7106",
+  "filename": "riverside_signal_s01e02_caption_en-us.scc",
+  "episodeCode": "RIVS01002",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7107",
+  "filename": "riverside_signal_s01e02_caption_es-la.dfxp",
+  "episodeCode": "RIVS01002",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7108",
+  "filename": "riverside_signal_s01e02_caption_es-la.scc",
+  "episodeCode": "RIVS01002",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7109",
+  "filename": "riverside_signal_s01e02_caption_pt-br.dfxp",
+  "episodeCode": "RIVS01002",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7110",
+  "filename": "riverside_signal_s01e02_caption_pt-br.scc",
+  "episodeCode": "RIVS01002",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7111",
+  "filename": "riverside_signal_s01e03_master_1080p_en-us.mov",
+  "episodeCode": "RIVS01003",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7112",
+  "filename": "riverside_signal_s01e03_caption_en-us.dfxp",
+  "episodeCode": "RIVS01003",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7113",
+  "filename": "riverside_signal_s01e03_caption_en-us.scc",
+  "episodeCode": "RIVS01003",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7114",
+  "filename": "riverside_signal_s01e03_caption_es-la.dfxp",
+  "episodeCode": "RIVS01003",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7115",
+  "filename": "riverside_signal_s01e03_caption_es-la.scc",
+  "episodeCode": "RIVS01003",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7116",
+  "filename": "riverside_signal_s01e03_caption_pt-br.dfxp",
+  "episodeCode": "RIVS01003",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7117",
+  "filename": "riverside_signal_s01e03_caption_pt-br_v2.dfxp",
+  "episodeCode": "RIVS01003",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7118",
+  "filename": "riverside_signal_s01e03_caption_pt-br.scc",
+  "episodeCode": "RIVS01003",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7119",
+  "filename": "riverside_signal_s01e03_caption_fr-fr.dfxp",
+  "episodeCode": "RIVS01003",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7120",
+  "filename": "riverside_signal_s01e04_master_1080p_en-us.mov",
+  "episodeCode": "RIVS01004",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7121",
+  "filename": "riverside_signal_s01e04_caption_en-us.dfxp",
+  "episodeCode": "RIVS01004",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7122",
+  "filename": "riverside_signal_s01e04_caption_en-us.scc",
+  "episodeCode": "RIVS01004",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7123",
+  "filename": "riverside_signal_s01e04_caption_es-la.dfxp",
+  "episodeCode": "RIVS01004",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7124",
+  "filename": "riverside_signal_s01e04_caption_es-la.scc",
+  "episodeCode": "RIVS01004",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7125",
+  "filename": "riverside_signal_s01e04_caption_fr-fr.dfxp",
+  "episodeCode": "RIVS01004",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7126",
+  "filename": "riverside_signal_s01e04_caption_fr-fr.scc",
+  "episodeCode": "RIVS01004",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7127",
+  "filename": "riverside_signal_s01e05_master_1080p_en-us.mov",
+  "episodeCode": "RIVS01005",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7128",
+  "filename": "riverside_signal_s01e05_caption_en-us.dfxp",
+  "episodeCode": "RIVS01005",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7129",
+  "filename": "riverside_signal_s01e05_caption_en-us.scc",
+  "episodeCode": "RIVS01005",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7130",
+  "filename": "riverside_signal_s01e05_caption_es-la.dfxp",
+  "episodeCode": "RIVS01005",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7131",
+  "filename": "riverside_signal_s01e05_caption_es-la.scc",
+  "episodeCode": "RIVS01005",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7132",
+  "filename": "riverside_signal_s01e05_caption_es-la_v2.scc",
+  "episodeCode": "RIVS01005",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7133",
+  "filename": "riverside_signal_s01e06_master_1080p_en-us.mov",
+  "episodeCode": "RIVS01006",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7134",
+  "filename": "riverside_signal_s01e06_caption_en-us.dfxp",
+  "episodeCode": "RIVS01006",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7135",
+  "filename": "riverside_signal_s01e06_caption_en-us.scc",
+  "episodeCode": "RIVS01006",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7136",
+  "filename": "riverside_signal_s01e06_caption_es-la.dfxp",
+  "episodeCode": "RIVS01006",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7137",
+  "filename": "riverside_signal_s01e06_caption_es-la.scc",
+  "episodeCode": "RIVS01006",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7138",
+  "filename": "riverside_signal_s01e06_caption_pt-br.dfxp",
+  "episodeCode": "RIVS01006",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7139",
+  "filename": "riverside_signal_s01e06_caption_pt-br.scc",
+  "episodeCode": "RIVS01006",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7140",
+  "filename": "riverside_signal_s01e07_master_1080p_en-us.mov",
+  "episodeCode": "RIVS01007",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7141",
+  "filename": "riverside_signal_s01e07_master_1080p_en-us_v2.mov",
+  "episodeCode": "RIVS01007",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7142",
+  "filename": "riverside_signal_s01e07_caption_en-us.dfxp",
+  "episodeCode": "RIVS01007",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7143",
+  "filename": "riverside_signal_s01e07_caption_en-us.scc",
+  "episodeCode": "RIVS01007",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7144",
+  "filename": "riverside_signal_s01e07_caption_en-us_v2.scc",
+  "episodeCode": "RIVS01007",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7145",
+  "filename": "riverside_signal_s01e07_caption_es-la.dfxp",
+  "episodeCode": "RIVS01007",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7146",
+  "filename": "riverside_signal_s01e07_caption_es-la_v2.dfxp",
+  "episodeCode": "RIVS01007",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7147",
+  "filename": "riverside_signal_s01e07_caption_es-la.scc",
+  "episodeCode": "RIVS01007",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7148",
+  "filename": "riverside_signal_s01e08_master_1080p_en-us.mov",
+  "episodeCode": "RIVS01008",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7149",
+  "filename": "riverside_signal_s01e08_caption_en-us.dfxp",
+  "episodeCode": "RIVS01008",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7150",
+  "filename": "riverside_signal_s01e08_caption_en-us.scc",
+  "episodeCode": "RIVS01008",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7151",
+  "filename": "riverside_signal_s01e08_caption_es-la.dfxp",
+  "episodeCode": "RIVS01008",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7152",
+  "filename": "riverside_signal_s01e08_caption_es-la.scc",
+  "episodeCode": "RIVS01008",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7153",
+  "filename": "riverside_signal_s01e08_caption_pt-br.dfxp",
+  "episodeCode": "RIVS01008",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7154",
+  "filename": "riverside_signal_s01e08_caption_pt-br.scc",
+  "episodeCode": "RIVS01008",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7155",
+  "filename": "riverside_signal_s01e08_caption_fr-fr.dfxp",
+  "episodeCode": "RIVS01008",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7156",
+  "filename": "riverside_signal_s01e08_caption_fr-fr.scc",
+  "episodeCode": "RIVS01008",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7157",
+  "filename": "riverside_signal_s01e08_caption_fr-fr_v2.scc",
+  "episodeCode": "RIVS01008",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7158",
+  "filename": "northstar_kitchen_s01e01_master_1080p_en-us.mov",
+  "episodeCode": "NORK01001",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7159",
+  "filename": "northstar_kitchen_s01e01_caption_en-us.dfxp",
+  "episodeCode": "NORK01001",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7160",
+  "filename": "northstar_kitchen_s01e01_caption_en-us.scc",
+  "episodeCode": "NORK01001",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7161",
+  "filename": "northstar_kitchen_s01e01_caption_es-la.dfxp",
+  "episodeCode": "NORK01001",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7162",
+  "filename": "northstar_kitchen_s01e01_caption_es-la.scc",
+  "episodeCode": "NORK01001",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7163",
+  "filename": "northstar_kitchen_s01e01_caption_pt-br.dfxp",
+  "episodeCode": "NORK01001",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7164",
+  "filename": "northstar_kitchen_s01e01_caption_pt-br_v2.dfxp",
+  "episodeCode": "NORK01001",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7165",
+  "filename": "northstar_kitchen_s01e01_caption_pt-br.scc",
+  "episodeCode": "NORK01001",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7166",
+  "filename": "northstar_kitchen_s01e02_master_1080p_en-us.mov",
+  "episodeCode": "NORK01002",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7167",
+  "filename": "northstar_kitchen_s01e02_master_1080p_en-us_v2.mov",
+  "episodeCode": "NORK01002",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7168",
+  "filename": "northstar_kitchen_s01e02_caption_en-us.dfxp",
+  "episodeCode": "NORK01002",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7169",
+  "filename": "northstar_kitchen_s01e02_caption_en-us.scc",
+  "episodeCode": "NORK01002",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7170",
+  "filename": "northstar_kitchen_s01e02_caption_en-us_v2.scc",
+  "episodeCode": "NORK01002",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7171",
+  "filename": "northstar_kitchen_s01e02_caption_es-la.dfxp",
+  "episodeCode": "NORK01002",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7172",
+  "filename": "northstar_kitchen_s01e03_master_1080p_en-us.mov",
+  "episodeCode": "NORK01003",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7173",
+  "filename": "northstar_kitchen_s01e03_caption_en-us.dfxp",
+  "episodeCode": "NORK01003",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7174",
+  "filename": "northstar_kitchen_s01e03_caption_en-us.scc",
+  "episodeCode": "NORK01003",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7175",
+  "filename": "northstar_kitchen_s01e03_caption_es-la.dfxp",
+  "episodeCode": "NORK01003",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7176",
+  "filename": "northstar_kitchen_s01e03_caption_es-la.scc",
+  "episodeCode": "NORK01003",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7177",
+  "filename": "northstar_kitchen_s01e04_master_1080p_en-us.mov",
+  "episodeCode": "NORK01004",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7178",
+  "filename": "northstar_kitchen_s01e04_master_1080p_en-us_v2.mov",
+  "episodeCode": "NORK01004",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7179",
+  "filename": "northstar_kitchen_s01e04_caption_en-us.dfxp",
+  "episodeCode": "NORK01004",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7180",
+  "filename": "northstar_kitchen_s01e04_caption_en-us.scc",
+  "episodeCode": "NORK01004",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7181",
+  "filename": "northstar_kitchen_s01e04_caption_es-la.dfxp",
+  "episodeCode": "NORK01004",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7182",
+  "filename": "northstar_kitchen_s01e04_caption_es-la_v2.dfxp",
+  "episodeCode": "NORK01004",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7183",
+  "filename": "northstar_kitchen_s01e04_caption_es-la.scc",
+  "episodeCode": "NORK01004",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7184",
+  "filename": "northstar_kitchen_s01e04_caption_pt-br.dfxp",
+  "episodeCode": "NORK01004",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7185",
+  "filename": "northstar_kitchen_s01e04_caption_pt-br.scc",
+  "episodeCode": "NORK01004",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7186",
+  "filename": "northstar_kitchen_s01e04_caption_fr-fr.dfxp",
+  "episodeCode": "NORK01004",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7187",
+  "filename": "northstar_kitchen_s01e04_caption_fr-fr.scc",
+  "episodeCode": "NORK01004",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7188",
+  "filename": "northstar_kitchen_s01e05_master_1080p_en-us.mov",
+  "episodeCode": "NORK01005",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7189",
+  "filename": "northstar_kitchen_s01e05_master_1080p_en-us_v2.mov",
+  "episodeCode": "NORK01005",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7190",
+  "filename": "northstar_kitchen_s01e05_caption_en-us.dfxp",
+  "episodeCode": "NORK01005",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7191",
+  "filename": "northstar_kitchen_s01e05_caption_en-us.scc",
+  "episodeCode": "NORK01005",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7192",
+  "filename": "northstar_kitchen_s01e05_caption_es-la.dfxp",
+  "episodeCode": "NORK01005",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7193",
+  "filename": "northstar_kitchen_s01e05_caption_es-la_v2.dfxp",
+  "episodeCode": "NORK01005",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7194",
+  "filename": "northstar_kitchen_s01e05_caption_es-la.scc",
+  "episodeCode": "NORK01005",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7195",
+  "filename": "northstar_kitchen_s01e05_caption_pt-br.dfxp",
+  "episodeCode": "NORK01005",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7196",
+  "filename": "northstar_kitchen_s01e05_caption_pt-br_v2.dfxp",
+  "episodeCode": "NORK01005",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7197",
+  "filename": "northstar_kitchen_s01e05_caption_pt-br.scc",
+  "episodeCode": "NORK01005",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7198",
+  "filename": "northstar_kitchen_s01e06_master_1080p_en-us.mov",
+  "episodeCode": "NORK01006",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7199",
+  "filename": "northstar_kitchen_s01e06_master_1080p_en-us_v2.mov",
+  "episodeCode": "NORK01006",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7200",
+  "filename": "northstar_kitchen_s01e06_caption_en-us.dfxp",
+  "episodeCode": "NORK01006",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7201",
+  "filename": "northstar_kitchen_s01e06_caption_en-us.scc",
+  "episodeCode": "NORK01006",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7202",
+  "filename": "northstar_kitchen_s01e06_caption_es-la.dfxp",
+  "episodeCode": "NORK01006",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7203",
+  "filename": "northstar_kitchen_s01e06_caption_es-la.scc",
+  "episodeCode": "NORK01006",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7204",
+  "filename": "northstar_kitchen_s01e06_caption_pt-br.dfxp",
+  "episodeCode": "NORK01006",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7205",
+  "filename": "northstar_kitchen_s01e06_caption_pt-br.scc",
+  "episodeCode": "NORK01006",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7206",
+  "filename": "northstar_kitchen_s01e07_master_1080p_en-us.mov",
+  "episodeCode": "NORK01007",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7207",
+  "filename": "northstar_kitchen_s01e07_master_1080p_en-us_v2.mov",
+  "episodeCode": "NORK01007",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7208",
+  "filename": "northstar_kitchen_s01e07_caption_en-us.dfxp",
+  "episodeCode": "NORK01007",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7209",
+  "filename": "northstar_kitchen_s01e07_caption_en-us.scc",
+  "episodeCode": "NORK01007",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7210",
+  "filename": "northstar_kitchen_s01e07_caption_es-la.dfxp",
+  "episodeCode": "NORK01007",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7211",
+  "filename": "northstar_kitchen_s01e07_caption_es-la_v2.dfxp",
+  "episodeCode": "NORK01007",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7212",
+  "filename": "northstar_kitchen_s01e07_caption_pt-br.dfxp",
+  "episodeCode": "NORK01007",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7213",
+  "filename": "northstar_kitchen_s01e07_caption_pt-br.scc",
+  "episodeCode": "NORK01007",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7214",
+  "filename": "northstar_kitchen_s01e07_caption_pt-br_v2.scc",
+  "episodeCode": "NORK01007",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7215",
+  "filename": "northstar_kitchen_s01e08_master_1080p_en-us.mov",
+  "episodeCode": "NORK01008",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7216",
+  "filename": "northstar_kitchen_s01e08_caption_en-us.dfxp",
+  "episodeCode": "NORK01008",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7217",
+  "filename": "northstar_kitchen_s01e08_caption_en-us.scc",
+  "episodeCode": "NORK01008",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7218",
+  "filename": "northstar_kitchen_s01e08_caption_es-la.dfxp",
+  "episodeCode": "NORK01008",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7219",
+  "filename": "northstar_kitchen_s01e08_caption_es-la.scc",
+  "episodeCode": "NORK01008",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7220",
+  "filename": "quiet_harbor_s01e01_master_1080p_en-us.mov",
+  "episodeCode": "QHAR01001",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7221",
+  "filename": "quiet_harbor_s01e01_master_1080p_en-us_v2.mov",
+  "episodeCode": "QHAR01001",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7222",
+  "filename": "quiet_harbor_s01e01_caption_en-us.dfxp",
+  "episodeCode": "QHAR01001",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7223",
+  "filename": "quiet_harbor_s01e01_caption_en-us.scc",
+  "episodeCode": "QHAR01001",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7224",
+  "filename": "quiet_harbor_s01e01_caption_es-la.dfxp",
+  "episodeCode": "QHAR01001",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7225",
+  "filename": "quiet_harbor_s01e01_caption_es-la.scc",
+  "episodeCode": "QHAR01001",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7226",
+  "filename": "quiet_harbor_s01e01_caption_pt-br.dfxp",
+  "episodeCode": "QHAR01001",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7227",
+  "filename": "quiet_harbor_s01e01_caption_pt-br.scc",
+  "episodeCode": "QHAR01001",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7228",
+  "filename": "quiet_harbor_s01e01_caption_pt-br_v2.scc",
+  "episodeCode": "QHAR01001",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7229",
+  "filename": "quiet_harbor_s01e01_caption_fr-fr.dfxp",
+  "episodeCode": "QHAR01001",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7230",
+  "filename": "quiet_harbor_s01e01_caption_fr-fr.scc",
+  "episodeCode": "QHAR01001",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7231",
+  "filename": "quiet_harbor_s01e02_master_1080p_en-us.mov",
+  "episodeCode": "QHAR01002",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7232",
+  "filename": "quiet_harbor_s01e02_caption_en-us.dfxp",
+  "episodeCode": "QHAR01002",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7233",
+  "filename": "quiet_harbor_s01e02_caption_en-us.scc",
+  "episodeCode": "QHAR01002",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7234",
+  "filename": "quiet_harbor_s01e02_caption_en-us_v2.scc",
+  "episodeCode": "QHAR01002",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7235",
+  "filename": "quiet_harbor_s01e02_caption_es-la.dfxp",
+  "episodeCode": "QHAR01002",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7236",
+  "filename": "quiet_harbor_s01e02_caption_es-la.scc",
+  "episodeCode": "QHAR01002",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7237",
+  "filename": "quiet_harbor_s01e02_caption_pt-br.dfxp",
+  "episodeCode": "QHAR01002",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7238",
+  "filename": "quiet_harbor_s01e02_caption_pt-br.scc",
+  "episodeCode": "QHAR01002",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7239",
+  "filename": "quiet_harbor_s01e02_caption_pt-br_v2.scc",
+  "episodeCode": "QHAR01002",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7240",
+  "filename": "quiet_harbor_s01e03_master_1080p_en-us.mov",
+  "episodeCode": "QHAR01003",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7241",
+  "filename": "quiet_harbor_s01e03_caption_en-us.dfxp",
+  "episodeCode": "QHAR01003",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7242",
+  "filename": "quiet_harbor_s01e03_caption_en-us.scc",
+  "episodeCode": "QHAR01003",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7243",
+  "filename": "quiet_harbor_s01e03_caption_es-la.scc",
+  "episodeCode": "QHAR01003",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7244",
+  "filename": "quiet_harbor_s01e04_master_1080p_en-us.mov",
+  "episodeCode": "QHAR01004",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7245",
+  "filename": "quiet_harbor_s01e04_caption_en-us.dfxp",
+  "episodeCode": "QHAR01004",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7246",
+  "filename": "quiet_harbor_s01e04_caption_en-us_v2.dfxp",
+  "episodeCode": "QHAR01004",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7247",
+  "filename": "quiet_harbor_s01e04_caption_en-us.scc",
+  "episodeCode": "QHAR01004",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7248",
+  "filename": "quiet_harbor_s01e04_caption_es-la.dfxp",
+  "episodeCode": "QHAR01004",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7249",
+  "filename": "quiet_harbor_s01e04_caption_es-la_v2.dfxp",
+  "episodeCode": "QHAR01004",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7250",
+  "filename": "quiet_harbor_s01e04_caption_es-la.scc",
+  "episodeCode": "QHAR01004",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7251",
+  "filename": "quiet_harbor_s01e05_master_1080p_en-us.mov",
+  "episodeCode": "QHAR01005",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7252",
+  "filename": "quiet_harbor_s01e05_caption_en-us.dfxp",
+  "episodeCode": "QHAR01005",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7253",
+  "filename": "quiet_harbor_s01e05_caption_en-us.scc",
+  "episodeCode": "QHAR01005",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7254",
+  "filename": "quiet_harbor_s01e05_caption_es-la.dfxp",
+  "episodeCode": "QHAR01005",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7255",
+  "filename": "quiet_harbor_s01e05_caption_es-la_v2.dfxp",
+  "episodeCode": "QHAR01005",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7256",
+  "filename": "quiet_harbor_s01e05_caption_es-la.scc",
+  "episodeCode": "QHAR01005",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7257",
+  "filename": "quiet_harbor_s01e05_caption_es-la_v2.scc",
+  "episodeCode": "QHAR01005",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7258",
+  "filename": "quiet_harbor_s01e05_caption_pt-br.dfxp",
+  "episodeCode": "QHAR01005",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7259",
+  "filename": "quiet_harbor_s01e05_caption_pt-br.scc",
+  "episodeCode": "QHAR01005",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7260",
+  "filename": "quiet_harbor_s01e05_caption_pt-br_v2.scc",
+  "episodeCode": "QHAR01005",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7261",
+  "filename": "quiet_harbor_s01e06_master_1080p_en-us.mov",
+  "episodeCode": "QHAR01006",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7262",
+  "filename": "quiet_harbor_s01e06_caption_en-us.dfxp",
+  "episodeCode": "QHAR01006",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7263",
+  "filename": "quiet_harbor_s01e06_caption_en-us.scc",
+  "episodeCode": "QHAR01006",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7264",
+  "filename": "quiet_harbor_s01e06_caption_es-la.dfxp",
+  "episodeCode": "QHAR01006",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7265",
+  "filename": "quiet_harbor_s01e06_caption_es-la_v2.dfxp",
+  "episodeCode": "QHAR01006",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7266",
+  "filename": "quiet_harbor_s01e06_caption_es-la.scc",
+  "episodeCode": "QHAR01006",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7267",
+  "filename": "quiet_harbor_s01e06_caption_es-la_v2.scc",
+  "episodeCode": "QHAR01006",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7268",
+  "filename": "quiet_harbor_s01e07_master_1080p_en-us.mov",
+  "episodeCode": "QHAR01007",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7269",
+  "filename": "quiet_harbor_s01e07_master_1080p_en-us_v2.mov",
+  "episodeCode": "QHAR01007",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7270",
+  "filename": "quiet_harbor_s01e07_caption_en-us.dfxp",
+  "episodeCode": "QHAR01007",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7271",
+  "filename": "quiet_harbor_s01e07_caption_en-us.scc",
+  "episodeCode": "QHAR01007",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7272",
+  "filename": "quiet_harbor_s01e07_caption_es-la.dfxp",
+  "episodeCode": "QHAR01007",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7273",
+  "filename": "quiet_harbor_s01e07_caption_es-la.scc",
+  "episodeCode": "QHAR01007",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7274",
+  "filename": "quiet_harbor_s01e08_master_1080p_en-us.mov",
+  "episodeCode": "QHAR01008",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7275",
+  "filename": "quiet_harbor_s01e08_master_1080p_en-us_v2.mov",
+  "episodeCode": "QHAR01008",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7276",
+  "filename": "quiet_harbor_s01e08_caption_en-us.dfxp",
+  "episodeCode": "QHAR01008",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7277",
+  "filename": "quiet_harbor_s01e08_caption_en-us.scc",
+  "episodeCode": "QHAR01008",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7278",
+  "filename": "quiet_harbor_s01e08_caption_es-la.scc",
+  "episodeCode": "QHAR01008",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7279",
+  "filename": "paper_lanterns_s01e01_caption_en-us.scc",
+  "episodeCode": "PLAN01001",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7280",
+  "filename": "paper_lanterns_s01e01_caption_es-la.dfxp",
+  "episodeCode": "PLAN01001",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7281",
+  "filename": "paper_lanterns_s01e01_caption_es-la.scc",
+  "episodeCode": "PLAN01001",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7282",
+  "filename": "paper_lanterns_s01e01_caption_pt-br.dfxp",
+  "episodeCode": "PLAN01001",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7283",
+  "filename": "paper_lanterns_s01e01_caption_pt-br.scc",
+  "episodeCode": "PLAN01001",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7284",
+  "filename": "paper_lanterns_s01e02_master_1080p_en-us.mov",
+  "episodeCode": "PLAN01002",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7285",
+  "filename": "paper_lanterns_s01e02_caption_en-us.dfxp",
+  "episodeCode": "PLAN01002",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7286",
+  "filename": "paper_lanterns_s01e02_caption_en-us.scc",
+  "episodeCode": "PLAN01002",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7287",
+  "filename": "paper_lanterns_s01e02_caption_en-us_v2.scc",
+  "episodeCode": "PLAN01002",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7288",
+  "filename": "paper_lanterns_s01e02_caption_es-la.dfxp",
+  "episodeCode": "PLAN01002",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7289",
+  "filename": "paper_lanterns_s01e02_caption_es-la.scc",
+  "episodeCode": "PLAN01002",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7290",
+  "filename": "paper_lanterns_s01e02_caption_pt-br.dfxp",
+  "episodeCode": "PLAN01002",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7291",
+  "filename": "paper_lanterns_s01e02_caption_fr-fr.dfxp",
+  "episodeCode": "PLAN01002",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7292",
+  "filename": "paper_lanterns_s01e02_caption_fr-fr_v2.dfxp",
+  "episodeCode": "PLAN01002",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7293",
+  "filename": "paper_lanterns_s01e02_caption_fr-fr.scc",
+  "episodeCode": "PLAN01002",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7294",
+  "filename": "paper_lanterns_s01e03_master_1080p_en-us.mov",
+  "episodeCode": "PLAN01003",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7295",
+  "filename": "paper_lanterns_s01e03_master_1080p_en-us_v2.mov",
+  "episodeCode": "PLAN01003",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7296",
+  "filename": "paper_lanterns_s01e03_caption_en-us.dfxp",
+  "episodeCode": "PLAN01003",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7297",
+  "filename": "paper_lanterns_s01e03_caption_en-us_v2.dfxp",
+  "episodeCode": "PLAN01003",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7298",
+  "filename": "paper_lanterns_s01e03_caption_en-us.scc",
+  "episodeCode": "PLAN01003",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7299",
+  "filename": "paper_lanterns_s01e03_caption_es-la.dfxp",
+  "episodeCode": "PLAN01003",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7300",
+  "filename": "paper_lanterns_s01e03_caption_es-la.scc",
+  "episodeCode": "PLAN01003",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7301",
+  "filename": "paper_lanterns_s01e03_caption_pt-br.dfxp",
+  "episodeCode": "PLAN01003",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7302",
+  "filename": "paper_lanterns_s01e03_caption_pt-br.scc",
+  "episodeCode": "PLAN01003",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7303",
+  "filename": "paper_lanterns_s01e03_caption_fr-fr.dfxp",
+  "episodeCode": "PLAN01003",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7304",
+  "filename": "paper_lanterns_s01e03_caption_fr-fr.scc",
+  "episodeCode": "PLAN01003",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7305",
+  "filename": "paper_lanterns_s01e04_master_1080p_en-us.mov",
+  "episodeCode": "PLAN01004",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7306",
+  "filename": "paper_lanterns_s01e04_master_1080p_en-us_v2.mov",
+  "episodeCode": "PLAN01004",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7307",
+  "filename": "paper_lanterns_s01e04_caption_en-us.dfxp",
+  "episodeCode": "PLAN01004",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7308",
+  "filename": "paper_lanterns_s01e04_caption_en-us.scc",
+  "episodeCode": "PLAN01004",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7309",
+  "filename": "paper_lanterns_s01e04_caption_es-la.dfxp",
+  "episodeCode": "PLAN01004",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7310",
+  "filename": "paper_lanterns_s01e04_caption_es-la.scc",
+  "episodeCode": "PLAN01004",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7311",
+  "filename": "paper_lanterns_s01e04_caption_pt-br.dfxp",
+  "episodeCode": "PLAN01004",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7312",
+  "filename": "paper_lanterns_s01e04_caption_pt-br.scc",
+  "episodeCode": "PLAN01004",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7313",
+  "filename": "paper_lanterns_s01e04_caption_fr-fr.dfxp",
+  "episodeCode": "PLAN01004",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7314",
+  "filename": "paper_lanterns_s01e04_caption_fr-fr.scc",
+  "episodeCode": "PLAN01004",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7315",
+  "filename": "paper_lanterns_s01e05_master_1080p_en-us.mov",
+  "episodeCode": "PLAN01005",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7316",
+  "filename": "paper_lanterns_s01e05_caption_en-us.dfxp",
+  "episodeCode": "PLAN01005",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7317",
+  "filename": "paper_lanterns_s01e05_caption_en-us.scc",
+  "episodeCode": "PLAN01005",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7318",
+  "filename": "paper_lanterns_s01e05_caption_es-la.dfxp",
+  "episodeCode": "PLAN01005",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7319",
+  "filename": "paper_lanterns_s01e05_caption_es-la.scc",
+  "episodeCode": "PLAN01005",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7320",
+  "filename": "paper_lanterns_s01e05_caption_pt-br.dfxp",
+  "episodeCode": "PLAN01005",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7321",
+  "filename": "paper_lanterns_s01e06_master_1080p_en-us.mov",
+  "episodeCode": "PLAN01006",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7322",
+  "filename": "paper_lanterns_s01e06_caption_en-us.dfxp",
+  "episodeCode": "PLAN01006",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7323",
+  "filename": "paper_lanterns_s01e06_caption_en-us_v2.dfxp",
+  "episodeCode": "PLAN01006",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7324",
+  "filename": "paper_lanterns_s01e06_caption_en-us.scc",
+  "episodeCode": "PLAN01006",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7325",
+  "filename": "paper_lanterns_s01e06_caption_es-la.dfxp",
+  "episodeCode": "PLAN01006",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7326",
+  "filename": "paper_lanterns_s01e06_caption_es-la.scc",
+  "episodeCode": "PLAN01006",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7327",
+  "filename": "paper_lanterns_s01e06_caption_pt-br.dfxp",
+  "episodeCode": "PLAN01006",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7328",
+  "filename": "paper_lanterns_s01e06_caption_pt-br.scc",
+  "episodeCode": "PLAN01006",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7329",
+  "filename": "paper_lanterns_s01e06_caption_fr-fr.dfxp",
+  "episodeCode": "PLAN01006",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7330",
+  "filename": "paper_lanterns_s01e06_caption_fr-fr.scc",
+  "episodeCode": "PLAN01006",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7331",
+  "filename": "paper_lanterns_s01e07_master_1080p_en-us.mov",
+  "episodeCode": "PLAN01007",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7332",
+  "filename": "paper_lanterns_s01e07_caption_en-us.dfxp",
+  "episodeCode": "PLAN01007",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7333",
+  "filename": "paper_lanterns_s01e07_caption_en-us.scc",
+  "episodeCode": "PLAN01007",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7334",
+  "filename": "paper_lanterns_s01e07_caption_es-la.dfxp",
+  "episodeCode": "PLAN01007",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7335",
+  "filename": "paper_lanterns_s01e07_caption_es-la_v2.dfxp",
+  "episodeCode": "PLAN01007",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7336",
+  "filename": "paper_lanterns_s01e07_caption_es-la.scc",
+  "episodeCode": "PLAN01007",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7337",
+  "filename": "paper_lanterns_s01e07_caption_pt-br.dfxp",
+  "episodeCode": "PLAN01007",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7338",
+  "filename": "paper_lanterns_s01e08_master_1080p_en-us.mov",
+  "episodeCode": "PLAN01008",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7339",
+  "filename": "paper_lanterns_s01e08_caption_en-us.dfxp",
+  "episodeCode": "PLAN01008",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7340",
+  "filename": "paper_lanterns_s01e08_caption_en-us.scc",
+  "episodeCode": "PLAN01008",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7341",
+  "filename": "paper_lanterns_s01e08_caption_es-la.dfxp",
+  "episodeCode": "PLAN01008",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7342",
+  "filename": "paper_lanterns_s01e08_caption_es-la.scc",
+  "episodeCode": "PLAN01008",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7343",
+  "filename": "glass_orchard_s01e01_master_1080p_en-us.mov",
+  "episodeCode": "GORC01001",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7344",
+  "filename": "glass_orchard_s01e01_caption_en-us.dfxp",
+  "episodeCode": "GORC01001",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7345",
+  "filename": "glass_orchard_s01e01_caption_en-us.scc",
+  "episodeCode": "GORC01001",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7346",
+  "filename": "glass_orchard_s01e01_caption_es-la.dfxp",
+  "episodeCode": "GORC01001",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7347",
+  "filename": "glass_orchard_s01e01_caption_es-la_v2.dfxp",
+  "episodeCode": "GORC01001",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7348",
+  "filename": "glass_orchard_s01e01_caption_es-la.scc",
+  "episodeCode": "GORC01001",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7349",
+  "filename": "glass_orchard_s01e01_caption_pt-br.scc",
+  "episodeCode": "GORC01001",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7350",
+  "filename": "glass_orchard_s01e02_master_1080p_en-us.mov",
+  "episodeCode": "GORC01002",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7351",
+  "filename": "glass_orchard_s01e02_caption_en-us.dfxp",
+  "episodeCode": "GORC01002",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7352",
+  "filename": "glass_orchard_s01e02_caption_en-us.scc",
+  "episodeCode": "GORC01002",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7353",
+  "filename": "glass_orchard_s01e02_caption_en-us_v2.scc",
+  "episodeCode": "GORC01002",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7354",
+  "filename": "glass_orchard_s01e02_caption_es-la.dfxp",
+  "episodeCode": "GORC01002",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7355",
+  "filename": "glass_orchard_s01e02_caption_es-la.scc",
+  "episodeCode": "GORC01002",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7356",
+  "filename": "glass_orchard_s01e02_caption_pt-br.dfxp",
+  "episodeCode": "GORC01002",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7357",
+  "filename": "glass_orchard_s01e02_caption_pt-br.scc",
+  "episodeCode": "GORC01002",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7358",
+  "filename": "glass_orchard_s01e02_caption_fr-fr.dfxp",
+  "episodeCode": "GORC01002",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7359",
+  "filename": "glass_orchard_s01e02_caption_fr-fr.scc",
+  "episodeCode": "GORC01002",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7360",
+  "filename": "glass_orchard_s01e02_caption_fr-fr_v2.scc",
+  "episodeCode": "GORC01002",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7361",
+  "filename": "glass_orchard_s01e03_master_1080p_en-us.mov",
+  "episodeCode": "GORC01003",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7362",
+  "filename": "glass_orchard_s01e03_master_1080p_en-us_v2.mov",
+  "episodeCode": "GORC01003",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7363",
+  "filename": "glass_orchard_s01e03_caption_en-us.dfxp",
+  "episodeCode": "GORC01003",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7364",
+  "filename": "glass_orchard_s01e03_caption_en-us_v2.dfxp",
+  "episodeCode": "GORC01003",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7365",
+  "filename": "glass_orchard_s01e03_caption_en-us.scc",
+  "episodeCode": "GORC01003",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7366",
+  "filename": "glass_orchard_s01e03_caption_es-la.dfxp",
+  "episodeCode": "GORC01003",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7367",
+  "filename": "glass_orchard_s01e03_caption_es-la.scc",
+  "episodeCode": "GORC01003",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7368",
+  "filename": "glass_orchard_s01e04_master_1080p_en-us.mov",
+  "episodeCode": "GORC01004",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7369",
+  "filename": "glass_orchard_s01e04_caption_en-us.dfxp",
+  "episodeCode": "GORC01004",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7370",
+  "filename": "glass_orchard_s01e04_caption_en-us.scc",
+  "episodeCode": "GORC01004",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7371",
+  "filename": "glass_orchard_s01e04_caption_es-la.scc",
+  "episodeCode": "GORC01004",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7372",
+  "filename": "glass_orchard_s01e04_caption_pt-br.dfxp",
+  "episodeCode": "GORC01004",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7373",
+  "filename": "glass_orchard_s01e04_caption_pt-br.scc",
+  "episodeCode": "GORC01004",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7374",
+  "filename": "glass_orchard_s01e05_master_1080p_en-us.mov",
+  "episodeCode": "GORC01005",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7375",
+  "filename": "glass_orchard_s01e05_caption_en-us.dfxp",
+  "episodeCode": "GORC01005",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7376",
+  "filename": "glass_orchard_s01e05_caption_en-us.scc",
+  "episodeCode": "GORC01005",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7377",
+  "filename": "glass_orchard_s01e05_caption_en-us_v2.scc",
+  "episodeCode": "GORC01005",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7378",
+  "filename": "glass_orchard_s01e05_caption_es-la.dfxp",
+  "episodeCode": "GORC01005",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7379",
+  "filename": "glass_orchard_s01e05_caption_es-la.scc",
+  "episodeCode": "GORC01005",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7380",
+  "filename": "glass_orchard_s01e05_caption_pt-br.dfxp",
+  "episodeCode": "GORC01005",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7381",
+  "filename": "glass_orchard_s01e05_caption_pt-br.scc",
+  "episodeCode": "GORC01005",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7382",
+  "filename": "glass_orchard_s01e05_caption_pt-br_v2.scc",
+  "episodeCode": "GORC01005",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7383",
+  "filename": "glass_orchard_s01e05_caption_fr-fr.dfxp",
+  "episodeCode": "GORC01005",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7384",
+  "filename": "glass_orchard_s01e05_caption_fr-fr.scc",
+  "episodeCode": "GORC01005",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7385",
+  "filename": "glass_orchard_s01e06_master_1080p_en-us.mov",
+  "episodeCode": "GORC01006",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7386",
+  "filename": "glass_orchard_s01e06_caption_en-us.dfxp",
+  "episodeCode": "GORC01006",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7387",
+  "filename": "glass_orchard_s01e06_caption_es-la.dfxp",
+  "episodeCode": "GORC01006",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7388",
+  "filename": "glass_orchard_s01e06_caption_es-la.scc",
+  "episodeCode": "GORC01006",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7389",
+  "filename": "glass_orchard_s01e07_master_1080p_en-us.mov",
+  "episodeCode": "GORC01007",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7390",
+  "filename": "glass_orchard_s01e07_caption_en-us.dfxp",
+  "episodeCode": "GORC01007",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7391",
+  "filename": "glass_orchard_s01e07_caption_es-la.dfxp",
+  "episodeCode": "GORC01007",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7392",
+  "filename": "glass_orchard_s01e07_caption_es-la.scc",
+  "episodeCode": "GORC01007",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7393",
+  "filename": "glass_orchard_s01e08_master_1080p_en-us.mov",
+  "episodeCode": "GORC01008",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7394",
+  "filename": "glass_orchard_s01e08_caption_en-us.dfxp",
+  "episodeCode": "GORC01008",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7395",
+  "filename": "glass_orchard_s01e08_caption_en-us_v2.dfxp",
+  "episodeCode": "GORC01008",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7396",
+  "filename": "glass_orchard_s01e08_caption_en-us.scc",
+  "episodeCode": "GORC01008",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7397",
+  "filename": "glass_orchard_s01e08_caption_en-us_v2.scc",
+  "episodeCode": "GORC01008",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7398",
+  "filename": "glass_orchard_s01e08_caption_es-la.dfxp",
+  "episodeCode": "GORC01008",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7399",
+  "filename": "glass_orchard_s01e08_caption_es-la.scc",
+  "episodeCode": "GORC01008",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7400",
+  "filename": "signal_house_s01e01_master_1080p_en-us.mov",
+  "episodeCode": "SIGH01001",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7401",
+  "filename": "signal_house_s01e01_caption_en-us.dfxp",
+  "episodeCode": "SIGH01001",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7402",
+  "filename": "signal_house_s01e01_caption_en-us.scc",
+  "episodeCode": "SIGH01001",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7403",
+  "filename": "signal_house_s01e01_caption_es-la.dfxp",
+  "episodeCode": "SIGH01001",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7404",
+  "filename": "signal_house_s01e01_caption_es-la_v2.dfxp",
+  "episodeCode": "SIGH01001",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7405",
+  "filename": "signal_house_s01e01_caption_es-la.scc",
+  "episodeCode": "SIGH01001",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7406",
+  "filename": "signal_house_s01e01_caption_pt-br.dfxp",
+  "episodeCode": "SIGH01001",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7407",
+  "filename": "signal_house_s01e01_caption_pt-br_v2.dfxp",
+  "episodeCode": "SIGH01001",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7408",
+  "filename": "signal_house_s01e01_caption_pt-br.scc",
+  "episodeCode": "SIGH01001",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7409",
+  "filename": "signal_house_s01e01_caption_fr-fr.dfxp",
+  "episodeCode": "SIGH01001",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7410",
+  "filename": "signal_house_s01e01_caption_fr-fr.scc",
+  "episodeCode": "SIGH01001",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7411",
+  "filename": "signal_house_s01e01_caption_fr-fr_v2.scc",
+  "episodeCode": "SIGH01001",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7412",
+  "filename": "signal_house_s01e02_master_1080p_en-us.mov",
+  "episodeCode": "SIGH01002",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7413",
+  "filename": "signal_house_s01e02_master_1080p_en-us_v2.mov",
+  "episodeCode": "SIGH01002",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7414",
+  "filename": "signal_house_s01e02_caption_en-us.scc",
+  "episodeCode": "SIGH01002",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7415",
+  "filename": "signal_house_s01e02_caption_es-la.dfxp",
+  "episodeCode": "SIGH01002",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7416",
+  "filename": "signal_house_s01e02_caption_es-la.scc",
+  "episodeCode": "SIGH01002",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7417",
+  "filename": "signal_house_s01e02_caption_pt-br.dfxp",
+  "episodeCode": "SIGH01002",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7418",
+  "filename": "signal_house_s01e02_caption_pt-br.scc",
+  "episodeCode": "SIGH01002",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7419",
+  "filename": "signal_house_s01e02_caption_fr-fr.dfxp",
+  "episodeCode": "SIGH01002",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7420",
+  "filename": "signal_house_s01e02_caption_fr-fr.scc",
+  "episodeCode": "SIGH01002",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7421",
+  "filename": "signal_house_s01e03_master_1080p_en-us.mov",
+  "episodeCode": "SIGH01003",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7422",
+  "filename": "signal_house_s01e03_caption_en-us.dfxp",
+  "episodeCode": "SIGH01003",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7423",
+  "filename": "signal_house_s01e03_caption_en-us_v2.dfxp",
+  "episodeCode": "SIGH01003",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7424",
+  "filename": "signal_house_s01e03_caption_en-us.scc",
+  "episodeCode": "SIGH01003",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7425",
+  "filename": "signal_house_s01e03_caption_es-la.dfxp",
+  "episodeCode": "SIGH01003",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7426",
+  "filename": "signal_house_s01e03_caption_es-la.scc",
+  "episodeCode": "SIGH01003",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7427",
+  "filename": "signal_house_s01e03_caption_pt-br.dfxp",
+  "episodeCode": "SIGH01003",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DELIVERED"
+ },
+ {
+  "id": "R7428",
+  "filename": "signal_house_s01e03_caption_pt-br.scc",
+  "episodeCode": "SIGH01003",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7429",
+  "filename": "signal_house_s01e03_caption_pt-br_v2.scc",
+  "episodeCode": "SIGH01003",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7430",
+  "filename": "signal_house_s01e04_master_1080p_en-us.mov",
+  "episodeCode": "SIGH01004",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7431",
+  "filename": "signal_house_s01e04_master_1080p_en-us_v2.mov",
+  "episodeCode": "SIGH01004",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7432",
+  "filename": "signal_house_s01e04_caption_en-us.dfxp",
+  "episodeCode": "SIGH01004",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7433",
+  "filename": "signal_house_s01e04_caption_en-us_v2.dfxp",
+  "episodeCode": "SIGH01004",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7434",
+  "filename": "signal_house_s01e04_caption_en-us.scc",
+  "episodeCode": "SIGH01004",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7435",
+  "filename": "signal_house_s01e04_caption_es-la.dfxp",
+  "episodeCode": "SIGH01004",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7436",
+  "filename": "signal_house_s01e04_caption_es-la.scc",
+  "episodeCode": "SIGH01004",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7437",
+  "filename": "signal_house_s01e04_caption_es-la_v2.scc",
+  "episodeCode": "SIGH01004",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7438",
+  "filename": "signal_house_s01e05_master_1080p_en-us.mov",
+  "episodeCode": "SIGH01005",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7439",
+  "filename": "signal_house_s01e05_master_1080p_en-us_v2.mov",
+  "episodeCode": "SIGH01005",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7440",
+  "filename": "signal_house_s01e05_caption_en-us.dfxp",
+  "episodeCode": "SIGH01005",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7441",
+  "filename": "signal_house_s01e05_caption_en-us.scc",
+  "episodeCode": "SIGH01005",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7442",
+  "filename": "signal_house_s01e05_caption_es-la.dfxp",
+  "episodeCode": "SIGH01005",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7443",
+  "filename": "signal_house_s01e05_caption_es-la.scc",
+  "episodeCode": "SIGH01005",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7444",
+  "filename": "signal_house_s01e05_caption_pt-br.dfxp",
+  "episodeCode": "SIGH01005",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7445",
+  "filename": "signal_house_s01e05_caption_pt-br.scc",
+  "episodeCode": "SIGH01005",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7446",
+  "filename": "signal_house_s01e06_master_1080p_en-us.mov",
+  "episodeCode": "SIGH01006",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7447",
+  "filename": "signal_house_s01e06_caption_en-us.dfxp",
+  "episodeCode": "SIGH01006",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7448",
+  "filename": "signal_house_s01e06_caption_en-us.scc",
+  "episodeCode": "SIGH01006",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7449",
+  "filename": "signal_house_s01e06_caption_es-la.dfxp",
+  "episodeCode": "SIGH01006",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7450",
+  "filename": "signal_house_s01e06_caption_es-la.scc",
+  "episodeCode": "SIGH01006",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "FAILED"
+ },
+ {
+  "id": "R7451",
+  "filename": "signal_house_s01e06_caption_es-la_v2.scc",
+  "episodeCode": "SIGH01006",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7452",
+  "filename": "signal_house_s01e06_caption_pt-br.scc",
+  "episodeCode": "SIGH01006",
+  "assetClass": "SCC",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7453",
+  "filename": "signal_house_s01e06_caption_fr-fr.dfxp",
+  "episodeCode": "SIGH01006",
+  "assetClass": "DFXP",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7454",
+  "filename": "signal_house_s01e06_caption_fr-fr.scc",
+  "episodeCode": "SIGH01006",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7455",
+  "filename": "signal_house_s01e06_caption_fr-fr_v2.scc",
+  "episodeCode": "SIGH01006",
+  "assetClass": "SCC",
+  "locale": "fr-FR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7456",
+  "filename": "signal_house_s01e07_master_1080p_en-us.mov",
+  "episodeCode": "SIGH01007",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7457",
+  "filename": "signal_house_s01e07_caption_en-us.dfxp",
+  "episodeCode": "SIGH01007",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7458",
+  "filename": "signal_house_s01e07_caption_en-us.scc",
+  "episodeCode": "SIGH01007",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "PROCESSING"
+ },
+ {
+  "id": "R7459",
+  "filename": "signal_house_s01e07_caption_es-la.dfxp",
+  "episodeCode": "SIGH01007",
+  "assetClass": "DFXP",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7460",
+  "filename": "signal_house_s01e07_caption_es-la.scc",
+  "episodeCode": "SIGH01007",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7461",
+  "filename": "signal_house_s01e08_master_1080p_en-us.mov",
+  "episodeCode": "SIGH01008",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7462",
+  "filename": "signal_house_s01e08_caption_en-us.dfxp",
+  "episodeCode": "SIGH01008",
+  "assetClass": "DFXP",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7463",
+  "filename": "signal_house_s01e08_caption_en-us.scc",
+  "episodeCode": "SIGH01008",
+  "assetClass": "SCC",
+  "locale": "en-US",
+  "status": "DONE"
+ },
+ {
+  "id": "R7464",
+  "filename": "signal_house_s01e08_caption_es-la.scc",
+  "episodeCode": "SIGH01008",
+  "assetClass": "SCC",
+  "locale": "es-LA",
+  "status": "DONE"
+ },
+ {
+  "id": "R7465",
+  "filename": "signal_house_s01e08_caption_pt-br.dfxp",
+  "episodeCode": "SIGH01008",
+  "assetClass": "DFXP",
+  "locale": "pt-BR",
+  "status": "DONE"
+ },
+ {
+  "id": "R7466",
+  "filename": "riverside_signal_s01e99_master_1080p_en-us.mov",
+  "episodeCode": "RIVS01099",
+  "assetClass": "A/V",
+  "locale": "en-US",
+  "status": "DONE"
+ }
+]

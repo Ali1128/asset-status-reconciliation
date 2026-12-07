@@ -1,0 +1,18 @@
+{
+  "name": "asset-status-reconciliation",
+  "version": "1.2.0",
+  "description": "Checks completed ingest state against tracker requirements and updates only exact, verified matches",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ali Aslam",
+  "bin": { "reconcile": "bin/reconcile.js" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/reconcile.js --requirements data/requirements.json --ingest data/ingest.json",
+    "sample-data": "node scripts/make-sample-data.js"
+  },
+  "optionalDependencies": {
+    "puppeteer-core": "^23.0.0"
+  }
+}

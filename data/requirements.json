@@ -1,0 +1,2626 @@
+[
+ {
+  "id": "REQ-0001",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01001",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0002",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01001",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0003",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01001",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0004",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01001",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0005",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01001",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0006",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01002",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0007",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01002",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0008",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01002",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0009",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01002",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0010",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01002",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0011",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01002",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0012",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01002",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0013",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01003",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0014",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01003",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0015",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01003",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0016",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01003",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0017",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01003",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0018",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01003",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0019",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01003",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0020",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01003",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0021",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01003",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0022",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01004",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0023",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01004",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0024",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01004",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0025",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01004",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0026",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01004",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0027",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01004",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0028",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01004",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0029",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01004",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0030",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01004",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0031",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01005",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": true
+ },
+ {
+  "id": "REQ-0032",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01005",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0033",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01005",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0034",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01005",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0035",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01005",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0036",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01006",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": true
+ },
+ {
+  "id": "REQ-0037",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01006",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0038",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01006",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0039",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01006",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0040",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01006",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0041",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01006",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0042",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01006",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0043",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01007",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0044",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01007",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0045",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01007",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0046",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01007",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0047",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01007",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0048",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01008",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0049",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01008",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0050",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01008",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0051",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01008",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0052",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01008",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0053",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01008",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0054",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01008",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0055",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01008",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0056",
+  "show": "Riverside Signal",
+  "episodeCode": "RIVS01008",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0057",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01001",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0058",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01001",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0059",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01001",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0060",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01001",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0061",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01001",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0062",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01001",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0063",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01001",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0064",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01002",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0065",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01002",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0066",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01002",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0067",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01002",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0068",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01002",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0069",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01003",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0070",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01003",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0071",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01003",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0072",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01003",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0073",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01003",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0074",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01004",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0075",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01004",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0076",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01004",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0077",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01004",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0078",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01004",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0079",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01004",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0080",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01004",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0081",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01004",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0082",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01004",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0083",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01005",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0084",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01005",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0085",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01005",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0086",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01005",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0087",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01005",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0088",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01005",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0089",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01005",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0090",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01006",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0091",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01006",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0092",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01006",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0093",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01006",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0094",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01006",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0095",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01006",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0096",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01006",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0097",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01007",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0098",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01007",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0099",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01007",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0100",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01007",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0101",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01007",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0102",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01007",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0103",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01007",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0104",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01008",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0105",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01008",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0106",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01008",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0107",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01008",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0108",
+  "show": "Northstar Kitchen",
+  "episodeCode": "NORK01008",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0109",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01001",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0110",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01001",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0111",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01001",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0112",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01001",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0113",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01001",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0114",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01001",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0115",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01001",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0116",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01001",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0117",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01001",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0118",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01002",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0119",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01002",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0120",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01002",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0121",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01002",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0122",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01002",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0123",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01002",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0124",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01002",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0125",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01003",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0126",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01003",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0127",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01003",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0128",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01003",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0129",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01003",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0130",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01004",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0131",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01004",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0132",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01004",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0133",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01004",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0134",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01004",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0135",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01005",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0136",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01005",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0137",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01005",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0138",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01005",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0139",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01005",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0140",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01005",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0141",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01005",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0142",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01006",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0143",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01006",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0144",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01006",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0145",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01006",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0146",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01006",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0147",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01007",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0148",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01007",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0149",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01007",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0150",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01007",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0151",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01007",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0152",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01008",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0153",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01008",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0154",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01008",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0155",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01008",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0156",
+  "show": "Quiet Harbor",
+  "episodeCode": "QHAR01008",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0157",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01001",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0158",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01001",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0159",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01001",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0160",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01001",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0161",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01001",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0162",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01001",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0163",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01001",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0164",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01002",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": true
+ },
+ {
+  "id": "REQ-0165",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01002",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0166",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01002",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0167",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01002",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0168",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01002",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0169",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01002",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0170",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01002",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0171",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01002",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0172",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01002",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0173",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01003",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0174",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01003",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0175",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01003",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0176",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01003",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0177",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01003",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0178",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01003",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0179",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01003",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0180",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01003",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0181",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01003",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0182",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01004",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0183",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01004",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0184",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01004",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0185",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01004",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0186",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01004",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0187",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01004",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0188",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01004",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0189",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01004",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0190",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01004",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0191",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01005",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0192",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01005",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0193",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01005",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0194",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01005",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0195",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01005",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0196",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01005",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0197",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01005",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0198",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01006",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0199",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01006",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0200",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01006",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0201",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01006",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0202",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01006",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0203",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01006",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0204",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01006",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0205",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01006",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0206",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01006",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0207",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01007",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0208",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01007",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0209",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01007",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0210",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01007",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0211",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01007",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0212",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01007",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0213",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01007",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0214",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01008",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0215",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01008",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0216",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01008",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0217",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01008",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0218",
+  "show": "Paper Lanterns",
+  "episodeCode": "PLAN01008",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0219",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01001",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0220",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01001",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0221",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01001",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0222",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01001",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0223",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01001",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0224",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01001",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0225",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01001",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0226",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01002",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0227",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01002",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0228",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01002",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0229",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01002",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0230",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01002",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0231",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01002",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0232",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01002",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0233",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01002",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0234",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01002",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0235",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01003",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0236",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01003",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0237",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01003",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0238",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01003",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0239",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01003",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0240",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01004",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0241",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01004",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0242",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01004",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0243",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01004",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0244",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01004",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0245",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01004",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0246",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01004",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0247",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01005",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0248",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01005",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0249",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01005",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0250",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01005",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0251",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01005",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0252",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01005",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0253",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01005",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0254",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01005",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0255",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01005",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0256",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01006",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0257",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01006",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0258",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01006",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0259",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01006",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0260",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01006",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0261",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01007",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0262",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01007",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0263",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01007",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0264",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01007",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0265",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01007",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0266",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01008",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0267",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01008",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0268",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01008",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0269",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01008",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0270",
+  "show": "Glass Orchard",
+  "episodeCode": "GORC01008",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0271",
+  "show": "Signal House",
+  "episodeCode": "SIGH01001",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0272",
+  "show": "Signal House",
+  "episodeCode": "SIGH01001",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0273",
+  "show": "Signal House",
+  "episodeCode": "SIGH01001",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0274",
+  "show": "Signal House",
+  "episodeCode": "SIGH01001",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0275",
+  "show": "Signal House",
+  "episodeCode": "SIGH01001",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0276",
+  "show": "Signal House",
+  "episodeCode": "SIGH01001",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0277",
+  "show": "Signal House",
+  "episodeCode": "SIGH01001",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0278",
+  "show": "Signal House",
+  "episodeCode": "SIGH01001",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0279",
+  "show": "Signal House",
+  "episodeCode": "SIGH01001",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0280",
+  "show": "Signal House",
+  "episodeCode": "SIGH01002",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0281",
+  "show": "Signal House",
+  "episodeCode": "SIGH01002",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0282",
+  "show": "Signal House",
+  "episodeCode": "SIGH01002",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0283",
+  "show": "Signal House",
+  "episodeCode": "SIGH01002",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0284",
+  "show": "Signal House",
+  "episodeCode": "SIGH01002",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0285",
+  "show": "Signal House",
+  "episodeCode": "SIGH01002",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0286",
+  "show": "Signal House",
+  "episodeCode": "SIGH01002",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0287",
+  "show": "Signal House",
+  "episodeCode": "SIGH01002",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0288",
+  "show": "Signal House",
+  "episodeCode": "SIGH01002",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0289",
+  "show": "Signal House",
+  "episodeCode": "SIGH01003",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0290",
+  "show": "Signal House",
+  "episodeCode": "SIGH01003",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0291",
+  "show": "Signal House",
+  "episodeCode": "SIGH01003",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0292",
+  "show": "Signal House",
+  "episodeCode": "SIGH01003",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0293",
+  "show": "Signal House",
+  "episodeCode": "SIGH01003",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0294",
+  "show": "Signal House",
+  "episodeCode": "SIGH01003",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0295",
+  "show": "Signal House",
+  "episodeCode": "SIGH01003",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0296",
+  "show": "Signal House",
+  "episodeCode": "SIGH01004",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0297",
+  "show": "Signal House",
+  "episodeCode": "SIGH01004",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0298",
+  "show": "Signal House",
+  "episodeCode": "SIGH01004",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0299",
+  "show": "Signal House",
+  "episodeCode": "SIGH01004",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0300",
+  "show": "Signal House",
+  "episodeCode": "SIGH01004",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0301",
+  "show": "Signal House",
+  "episodeCode": "SIGH01005",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0302",
+  "show": "Signal House",
+  "episodeCode": "SIGH01005",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0303",
+  "show": "Signal House",
+  "episodeCode": "SIGH01005",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0304",
+  "show": "Signal House",
+  "episodeCode": "SIGH01005",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": true
+ },
+ {
+  "id": "REQ-0305",
+  "show": "Signal House",
+  "episodeCode": "SIGH01005",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0306",
+  "show": "Signal House",
+  "episodeCode": "SIGH01005",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0307",
+  "show": "Signal House",
+  "episodeCode": "SIGH01005",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0308",
+  "show": "Signal House",
+  "episodeCode": "SIGH01006",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0309",
+  "show": "Signal House",
+  "episodeCode": "SIGH01006",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0310",
+  "show": "Signal House",
+  "episodeCode": "SIGH01006",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0311",
+  "show": "Signal House",
+  "episodeCode": "SIGH01006",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0312",
+  "show": "Signal House",
+  "episodeCode": "SIGH01006",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0313",
+  "show": "Signal House",
+  "episodeCode": "SIGH01006",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0314",
+  "show": "Signal House",
+  "episodeCode": "SIGH01006",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0315",
+  "show": "Signal House",
+  "episodeCode": "SIGH01006",
+  "locale": "fr-FR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0316",
+  "show": "Signal House",
+  "episodeCode": "SIGH01006",
+  "locale": "fr-FR",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0317",
+  "show": "Signal House",
+  "episodeCode": "SIGH01007",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0318",
+  "show": "Signal House",
+  "episodeCode": "SIGH01007",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0319",
+  "show": "Signal House",
+  "episodeCode": "SIGH01007",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0320",
+  "show": "Signal House",
+  "episodeCode": "SIGH01007",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0321",
+  "show": "Signal House",
+  "episodeCode": "SIGH01007",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": false
+ },
+ {
+  "id": "REQ-0322",
+  "show": "Signal House",
+  "episodeCode": "SIGH01008",
+  "locale": "en-US",
+  "assetClass": "A/V",
+  "linked": false
+ },
+ {
+  "id": "REQ-0323",
+  "show": "Signal House",
+  "episodeCode": "SIGH01008",
+  "locale": "en-US",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0324",
+  "show": "Signal House",
+  "episodeCode": "SIGH01008",
+  "locale": "en-US",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0325",
+  "show": "Signal House",
+  "episodeCode": "SIGH01008",
+  "locale": "es-LA",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0326",
+  "show": "Signal House",
+  "episodeCode": "SIGH01008",
+  "locale": "es-LA",
+  "assetClass": "SCC",
+  "linked": true
+ },
+ {
+  "id": "REQ-0327",
+  "show": "Signal House",
+  "episodeCode": "SIGH01008",
+  "locale": "pt-BR",
+  "assetClass": "DFXP",
+  "linked": false
+ },
+ {
+  "id": "REQ-0328",
+  "show": "Signal House",
+  "episodeCode": "SIGH01008",
+  "locale": "pt-BR",
+  "assetClass": "SCC",
+  "linked": false
+ }
+]
